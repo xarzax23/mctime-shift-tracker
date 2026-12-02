@@ -1,0 +1,443 @@
+[
+  {
+    "id": 1,
+    "name": "Worker 001",
+    "section": "screen_printing",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 2,
+    "name": "Worker 002",
+    "section": "screen_printing",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 3,
+    "name": "Worker 003",
+    "section": "screen_printing",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 4,
+    "name": "Worker 004",
+    "section": "screen_printing",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 5,
+    "name": "Worker 005",
+    "section": "screen_printing",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 6,
+    "name": "Worker 006",
+    "section": "screen_printing",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 7,
+    "name": "Worker 007",
+    "section": "screen_printing",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 8,
+    "name": "Worker 008",
+    "section": "screen_printing",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 9,
+    "name": "Worker 009",
+    "section": "screen_printing",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 10,
+    "name": "Worker 010",
+    "section": "laser",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 11,
+    "name": "Worker 011",
+    "section": "laser",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 12,
+    "name": "Worker 012",
+    "section": "laser",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 13,
+    "name": "Worker 013",
+    "section": "laser",
+    "start_shift": "N",
+    "pattern": "fixed"
+  },
+  {
+    "id": 14,
+    "name": "Worker 014",
+    "section": "laser",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 15,
+    "name": "Worker 015",
+    "section": "laser",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 16,
+    "name": "Worker 016",
+    "section": "laser",
+    "start_shift": "M",
+    "pattern": "fixed"
+  },
+  {
+    "id": 17,
+    "name": "Worker 017",
+    "section": "laser",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 18,
+    "name": "Worker 018",
+    "section": "laser",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 19,
+    "name": "Worker 019",
+    "section": "embroidery",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 20,
+    "name": "Worker 020",
+    "section": "embroidery",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 21,
+    "name": "Worker 021",
+    "section": "embroidery",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 22,
+    "name": "Worker 022",
+    "section": "embroidery",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 23,
+    "name": "Worker 023",
+    "section": "embroidery",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 24,
+    "name": "Worker 024",
+    "section": "embroidery",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 25,
+    "name": "Worker 025",
+    "section": "embroidery",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 26,
+    "name": "Worker 026",
+    "section": "embroidery",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 27,
+    "name": "Worker 027",
+    "section": "embroidery",
+    "start_shift": "N",
+    "pattern": "fixed"
+  },
+  {
+    "id": 28,
+    "name": "Worker 028",
+    "section": "digital",
+    "start_shift": "T",
+    "pattern": "fixed"
+  },
+  {
+    "id": 29,
+    "name": "Worker 029",
+    "section": "digital",
+    "start_shift": "N",
+    "pattern": "fixed"
+  },
+  {
+    "id": 30,
+    "name": "Worker 030",
+    "section": "digital",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 31,
+    "name": "Worker 031",
+    "section": "digital",
+    "start_shift": "N",
+    "pattern": "supervisor"
+  },
+  {
+    "id": 32,
+    "name": "Worker 032",
+    "section": "digital",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 33,
+    "name": "Worker 033",
+    "section": "digital",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 34,
+    "name": "Worker 034",
+    "section": "digital",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 35,
+    "name": "Worker 035",
+    "section": "digital",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 36,
+    "name": "Worker 036",
+    "section": "digital",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 37,
+    "name": "Worker 037",
+    "section": "heat_press",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 38,
+    "name": "Worker 038",
+    "section": "heat_press",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 39,
+    "name": "Worker 039",
+    "section": "heat_press",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 40,
+    "name": "Worker 040",
+    "section": "heat_press",
+    "start_shift": "T",
+    "pattern": "fixed"
+  },
+  {
+    "id": 41,
+    "name": "Worker 041",
+    "section": "heat_press",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 42,
+    "name": "Worker 042",
+    "section": "heat_press",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 43,
+    "name": "Worker 043",
+    "section": "heat_press",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 44,
+    "name": "Worker 044",
+    "section": "heat_press",
+    "start_shift": "T",
+    "pattern": "supervisor"
+  },
+  {
+    "id": 45,
+    "name": "Worker 045",
+    "section": "heat_press",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 46,
+    "name": "Worker 046",
+    "section": "sublimation",
+    "start_shift": "T",
+    "pattern": "fixed"
+  },
+  {
+    "id": 47,
+    "name": "Worker 047",
+    "section": "sublimation",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 48,
+    "name": "Worker 048",
+    "section": "sublimation",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 49,
+    "name": "Worker 049",
+    "section": "sublimation",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 50,
+    "name": "Worker 050",
+    "section": "sublimation",
+    "start_shift": "N",
+    "pattern": "fixed"
+  },
+  {
+    "id": 51,
+    "name": "Worker 051",
+    "section": "sublimation",
+    "start_shift": "N",
+    "pattern": "fixed"
+  },
+  {
+    "id": 52,
+    "name": "Worker 052",
+    "section": "sublimation",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 53,
+    "name": "Worker 053",
+    "section": "sublimation",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 54,
+    "name": "Worker 054",
+    "section": "sublimation",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 55,
+    "name": "Worker 055",
+    "section": "packing",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 56,
+    "name": "Worker 056",
+    "section": "packing",
+    "start_shift": "T",
+    "pattern": "fixed"
+  },
+  {
+    "id": 57,
+    "name": "Worker 057",
+    "section": "packing",
+    "start_shift": "T",
+    "pattern": "standard"
+  },
+  {
+    "id": 58,
+    "name": "Worker 058",
+    "section": "packing",
+    "start_shift": "N",
+    "pattern": "supervisor"
+  },
+  {
+    "id": 59,
+    "name": "Worker 059",
+    "section": "packing",
+    "start_shift": "M",
+    "pattern": "fixed"
+  },
+  {
+    "id": 60,
+    "name": "Worker 060",
+    "section": "packing",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 61,
+    "name": "Worker 061",
+    "section": "packing",
+    "start_shift": "N",
+    "pattern": "standard"
+  },
+  {
+    "id": 62,
+    "name": "Worker 062",
+    "section": "packing",
+    "start_shift": "M",
+    "pattern": "standard"
+  },
+  {
+    "id": 63,
+    "name": "Worker 063",
+    "section": "packing",
+    "start_shift": "N",
+    "pattern": "standard"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "screen_printing": 3,
+  "laser": 3,
+  "embroidery": 2,
+  "digital": 3,
+  "heat_press": 3,
+  "sublimation": 3,
+  "packing": 3
+}
